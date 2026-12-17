@@ -1,6 +1,6 @@
 # Chimera Protocol (Sui Hackathon DeVinci 2025)
 
-**Demo (video): [https://youtu.be/hTch8-XVzb0]()**
+**Demo (video): [https://youtu.be/hTch8-XVzb0](https://youtu.be/hTch8-XVzb0)**
 
 Web3 game prototype on Sui: monster NFTs, in-game economy (CIM),
 off-chain battles simulated in a TEE, then settled on-chain.
